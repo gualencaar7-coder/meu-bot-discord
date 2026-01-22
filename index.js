@@ -9,7 +9,7 @@ const client = new Client({
   partials: [Partials.Message, Partials.Channel, Partials.Reaction]
 });
 
-const LOG_CHANNEL_ID = "1463719447708565685";
+const LOG_CHANNEL_ID = "1463726595301703847";
 
 client.once("ready", () => {
   console.log(`✅ Bot ligado como ${client.user.tag}`);
@@ -48,3 +48,4 @@ client.on("messageReactionRemove", async (reaction, user) => {
 });
 
 client.login(process.env.TOKEN);
+
